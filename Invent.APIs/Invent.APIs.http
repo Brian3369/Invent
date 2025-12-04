@@ -1,0 +1,6 @@
+@Invent.APIs_HostAddress = http://localhost:5096
+
+GET {{Invent.APIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
